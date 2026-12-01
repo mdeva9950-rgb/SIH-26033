@@ -49,6 +49,11 @@ Farmers can register, create product listings, add quantities, set prices and up
 
 The platform will also include logistics support to coordinate pickup and delivery. AI-based demand forecasting can estimate which products may be in demand, helping farmers plan their production and sales. Route optimization can help delivery partners select efficient routes.
 
+##FarmConnect – Prototype Architecture Diagram
+
+<img width="1536" height="1024" alt="FarmConnect_ From Farm to Home" src="https://github.com/user-attachments/assets/56bb2ae4-9f58-405a-b843-6cc489342f3c" />
+
+
 ### How It Addresses the Problem
 
 - Reduces dependence on multiple intermediaries through direct connections.
